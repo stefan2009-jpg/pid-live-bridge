@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pid-live-bridge"
+version = "0.1.0"
+description = "Live serial telemetry and PID tuning bridge for ESP32/STM32 and Python"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = ["pyserial>=3.5", "pyqtgraph>=0.13", "PyQt6>=6.5"]
+
+[project.scripts]
+pid-bridge = "pid_bridge.app:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
